@@ -49,5 +49,5 @@ Neste primeiro momento, o repositório concentra a documentação dos fundamento
 ## Autor
 
 **Carlos Gomes Miranda**  
-Estudante de Ciências da Computação — UECE  
+Estudante de Licenciatura em Computação — UECE  
 [GitHub](https://github.com/carlosgomesmiranda)
